@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/579626665611747032/ba17905f113344dab80376ac5ba6e52d/artifacts
+end_time: 1797918727263
+entry_point_name: ''
+experiment_id: '579626665611747032'
+lifecycle_stage: active
+run_id: ba17905f113344dab80376ac5ba6e52d
+run_name: enthused-carp-832
+run_uuid: ba17905f113344dab80376ac5ba6e52d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797918717077
+status: 3
+tags: []
+user_id: runner
