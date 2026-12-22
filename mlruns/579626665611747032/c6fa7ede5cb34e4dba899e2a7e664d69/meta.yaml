@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/579626665611747032/c6fa7ede5cb34e4dba899e2a7e664d69/artifacts
+end_time: 1797918786622
+entry_point_name: ''
+experiment_id: '579626665611747032'
+lifecycle_stage: active
+run_id: c6fa7ede5cb34e4dba899e2a7e664d69
+run_name: aged-dolphin-722
+run_uuid: c6fa7ede5cb34e4dba899e2a7e664d69
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797918778308
+status: 3
+tags: []
+user_id: runner
